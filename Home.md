@@ -2,5 +2,5 @@
 
 ## Some of the useful commands
 
-Command | Description
-npm init | Initialize directory with package.json, to declare dependencies.
+| Command | Description |
+| npm init | Initialize directory with package.json, to declare dependencies. |
